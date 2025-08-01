@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Checkpoints models
+*pth
+
+# Images
+*.png
+*.jpg
+
+# Compress files
+*.7z
+*.zip
+*.rar
+
+#
+
+

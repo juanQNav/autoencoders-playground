@@ -1,0 +1,14 @@
+[project]
+name = "autoencoders-pg"
+version = "0.1.0"
+description = "Collection of mini-projects and experiments to learn and explore autoencoders from scratch."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib-backend-sixel>=0.1.0",
+    "matplotlib>=3.10.5",
+    "torchvision>=0.22.1",
+    "torch-summary>=1.4.5",
+    "tqdm>=4.67.1",
+    "scikit-learn>=1.7.1",
+]
